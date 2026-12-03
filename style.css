@@ -1,0 +1,40 @@
+body{
+    margin:0;
+    text-align: center;
+}
+header{
+    display:flex;
+    justify-content: space-between;
+    padding:10px;
+    background: navy;
+    color: white;
+}
+nav a{
+    color:white;
+    text-decoration: none;
+    text-align: center;
+    padding: 15px;
+    margin: 10px;
+}
+section{
+    padding: 10px;
+}
+.hero{
+    background: lightblue;
+    color: white;
+    align-items: center;
+    padding: 100px;
+}
+.box{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:10px;
+}
+footer{
+    display:flex;
+    justify-content: space-around;
+    padding:10px;
+    background: navy;
+    color: white;
+}
+
